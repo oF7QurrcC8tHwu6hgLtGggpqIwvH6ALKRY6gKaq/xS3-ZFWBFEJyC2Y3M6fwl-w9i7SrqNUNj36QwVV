@@ -1,4 +1,4 @@
-[為替レート] 1USD = 161.429167円 (open.er-api.com (取得日時: Fri, 11 Dec 2026 00:02:31 +0000))
+[為替レート] 1USD = 161.324358円 (open.er-api.com (取得日時: Sat, 12 Dec 2026 00:02:32 +0000))
 [EN][一覧取得] page 1/10  累計40件
 [EN][一覧取得] page 2/10  累計80件
 [EN][一覧取得] page 3/10  累計120件
@@ -23,14 +23,23 @@
 [JA][一覧取得完了] 取得件数=367  API申告件数=367
 [進捗] 50/367 件処理完了
 [進捗] 100/367 件処理完了
+    [リトライ 1/3] goods_id=633 例外: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://api.lootbar.com/api/market/goods/price_history/?game=knivesout&goods_id=633&days=30&subgame_name=10007
+  -   user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.lootbar.com/ja/market/goods/633
+  -   cookie: __obref=93b0479f-6aa9-4a8f-a89a-1445d8546b05; _gcl_au=1.1.782277169.1797047993; _ga=GA1.1.1892241455.1797047993; lastRskxRun=1797047993396; rskxRunCookie=0; rCookie=o70cjvy821fowjeqzvq99mxjvz60l; forterToken=5b4d346d81c64aff9162764d99c721cb_1797047993348__UDF43-m4_25ck_; _ga_KMQ171GYJM=GS2.1.s1797047993$o1$g1$t1797047997$j56$l0$h1189826694
+
 [進捗] 150/367 件処理完了
 [進捗] 200/367 件処理完了
 [進捗] 250/367 件処理完了
 [進捗] 300/367 件処理完了
 [進捗] 350/367 件処理完了
 [進捗] 367/367 件処理完了
-[保存] スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-11.csv
+[保存] スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-12.csv
 [保存] Web表示用最新データ: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/latest.csv
-[比較対象] 前回スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-10.csv (367件)
+[比較対象] 前回スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-11.csv (367件)
 [保存] Excel: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/output/lootbar_knivesout_market_list.xlsx
 [送信] メール送信完了(BCC方式): 1件の宛先
