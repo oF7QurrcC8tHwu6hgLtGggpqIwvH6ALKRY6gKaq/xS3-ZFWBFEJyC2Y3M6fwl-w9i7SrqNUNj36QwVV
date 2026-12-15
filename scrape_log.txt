@@ -1,15 +1,16 @@
-[為替レート] 1USD = 161.400256円 (open.er-api.com (取得日時: Mon, 14 Dec 2026 00:02:31 +0000))
+[為替レート] 1USD = 161.759058円 (open.er-api.com (取得日時: Tue, 15 Dec 2026 00:02:31 +0000))
 [EN][一覧取得] page 1/10  累計40件
-[EN][一覧取得] page 2/10  累計80件
-[EN][一覧取得] page 3/10  累計120件
-[EN][一覧取得] page 4/10  累計160件
-[EN][一覧取得] page 5/10  累計200件
-[EN][一覧取得] page 6/10  累計240件
-[EN][一覧取得] page 7/10  累計280件
-[EN][一覧取得] page 8/10  累計320件
-[EN][一覧取得] page 9/10  累計360件
-[EN][一覧取得] page 10/10  累計367件
-[EN][一覧取得完了] 取得件数=367  API申告件数=367
+[EN][一覧取得] page 2/10  累計79件
+[EN][一覧取得] page 3/10  累計119件
+[EN][一覧取得] page 4/10  累計159件
+[EN][一覧取得] page 5/10  累計199件
+[EN][一覧取得] page 6/10  累計239件
+[EN][一覧取得] page 7/10  累計279件
+[EN][一覧取得] page 8/10  累計319件
+[EN][一覧取得] page 9/10  累計359件
+[EN][一覧取得] page 10/10  累計366件
+[EN][一覧取得完了] 取得件数=366  API申告件数=367
+[EN][!!! 不一致警告 !!!] 取得件数とAPI申告件数が一致しません
 [JA][一覧取得] page 1/10  累計40件
 [JA][一覧取得] page 2/10  累計80件
 [JA][一覧取得] page 3/10  累計120件
@@ -21,16 +22,16 @@
 [JA][一覧取得] page 9/10  累計360件
 [JA][一覧取得] page 10/10  累計367件
 [JA][一覧取得完了] 取得件数=367  API申告件数=367
-[進捗] 50/367 件処理完了
-[進捗] 100/367 件処理完了
-[進捗] 150/367 件処理完了
-[進捗] 200/367 件処理完了
-[進捗] 250/367 件処理完了
-[進捗] 300/367 件処理完了
-[進捗] 350/367 件処理完了
-[進捗] 367/367 件処理完了
-[保存] スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-14.csv
+[進捗] 50/366 件処理完了
+[進捗] 100/366 件処理完了
+[進捗] 150/366 件処理完了
+[進捗] 200/366 件処理完了
+[進捗] 250/366 件処理完了
+[進捗] 300/366 件処理完了
+[進捗] 350/366 件処理完了
+[進捗] 366/366 件処理完了
+[保存] スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-15.csv
 [保存] Web表示用最新データ: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/latest.csv
-[比較対象] 前回スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-13.csv (367件)
+[比較対象] 前回スナップショット: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/data/history/2026-12-14.csv (367件)
 [保存] Excel: /home/runner/work/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/xS3-ZFWBFEJyC2Y3M6fwl-w9i7SrqNUNj36QwVV/output/lootbar_knivesout_market_list.xlsx
 [送信] メール送信完了(BCC方式): 1件の宛先
