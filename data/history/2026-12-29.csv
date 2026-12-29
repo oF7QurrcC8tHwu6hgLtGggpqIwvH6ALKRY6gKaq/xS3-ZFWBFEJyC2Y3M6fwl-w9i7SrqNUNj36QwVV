@@ -1,0 +1,369 @@
+﻿goods_id,商品名,商品名_原文,ジャンル,ジャンル_原文,直近成約価格_円,直近成約日,直近30日間の成約数_近似,直近30日間の平均成約価格_円,現在出品最安値_円,現在出品最高値_円,現在出品参考価格_円,現在出品数,備考,取得日
+55,M4A1:全機待機 先鋒版(専属),M4A1: Golden Grandeur Vanguard Edition (Exclusive),銃器,Weapon,3251,2026-12-29,17,3252,3251,1625737,6503,193,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+56,M4A1:全機待機 豪華版(専属),M4A1: Golden Grandeur Enjoy Edition (Exclusive),銃器,Weapon,6503,2026-12-25,4,6503,8555,99383,13006,27,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+57,M4A1:全機待機 進化版(専属),M4A1: Golden Grandeur Advanced Edition (Exclusive),銃器,Weapon,13006,2026-12-28,2,13006,13006,13006,26012,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+58,M4A1:全機待機 旗艦版(専属),M4A1: Golden Grandeur Flagship Edition (Exclusive),銃器,Weapon,24386,2026-12-25,3,24386,0,0,48772,0,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+59,M4A1:全機待機 豪華版Ⅰ(専属),M4A1: Golden Grandeur Deluxe Edition I (Exclusive),銃器,Weapon,43895,2026-12-25,8,43895,43895,43895,87790,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+60,M4A1:全機待機 豪華版Ⅱ(専属),M4A1: Golden Grandeur Deluxe Edition II (Exclusive),銃器,Weapon,130059,2026-12-23,2,130059,146316,146316,260118,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+61,M4A1:全機待機 豪華版Ⅲ(専属),M4A1: Golden Grandeur Deluxe Edition III (Exclusive),銃器,Weapon,365791,2026-12-28,2,365791,365791,365791,731582,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+62,95式:不知火舞 先鋒版(専属),QBZ-95: Mai Shiranui Vanguard Edition (Exclusive),銃器,Weapon,7213,2026-12-29,37,7749,7178,1625737,8942,116,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+63,95式:不知火舞 豪華版(専属),QBZ-95: Mai Shiranui Enjoy Edition (Exclusive),銃器,Weapon,10837,2026-12-29,53,11024,11156,154403,17883,18,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+64,95式:不知火舞 旗艦版(専属),QBZ-95: Mai Shiranui Flagship Edition (Exclusive),銃器,Weapon,14306,2026-12-29,27,17289,17545,43649,35766,12,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+65,星宿:メカストームボックス,Starway: Mechanical Storm Box,お宝 / 宝箱,Treasure / treasure chest,,,,,22733,40643,22760,3,直近30日間の取引データなし,2026-12-29
+66,星宿:ゴールドブレードボックス,Starway: Knife of the Golden Hall Box,お宝 / 宝箱,Treasure / treasure chest,,,,,96600,96600,22760,1,直近30日間の取引データなし,2026-12-29
+67,「不思議な庭園」愛蔵版限定BOX,[Mysterious Garden] Collection Box,お宝 / 宝箱,Treasure / treasure chest,,,,,406434,1625737,16257,2,直近30日間の取引データなし,2026-12-29
+68,「Pearl Daydream」限定BOX,Time Garden Day Box,お宝 / 宝箱,Treasure / treasure chest,,,,,27311,65860,5528,4,直近30日間の取引データなし,2026-12-29
+69,「Midnight Galaxy」限定BOX,Time Garden Midnight Box,お宝 / 宝箱,Treasure / treasure chest,,,,,23168,65860,5528,5,直近30日間の取引データなし,2026-12-29
+80,M27:天下無双 先鋒版(専属),M27: Second to None Vanguard Edition (Exclusive),銃器,Weapon,,,,,813,1625737,1626,554,直近30日間の取引データなし,2026-12-29
+81,M27:天下無双 豪華版(専属),M27: Second to None Enjoy Edition (Exclusive),銃器,Weapon,,,,,1626,234121,3251,119,直近30日間の取引データなし,2026-12-29
+82,M27:天下無双 進化版(専属),M27: Second to None Advanced Edition (Exclusive),銃器,Weapon,3251,2026-12-26,2,3251,3251,276375,6503,17,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+83,M27:天下無双 旗艦版(専属),M27: Second to None Flagship Edition (Exclusive),銃器,Weapon,,,,,5853,22760,11705,19,直近30日間の取引データなし,2026-12-29
+84,M27:天下無双 豪華版Ⅰ(専属),M27: Second to None Deluxe Edition I (Exclusive),銃器,Weapon,,,,,11380,37993,22760,11,直近30日間の取引データなし,2026-12-29
+85,M27:天下無双 豪華版Ⅱ(専属),M27: Second to None Deluxe Edition II (Exclusive),銃器,Weapon,,,,,21947,143504,43895,2,直近30日間の取引データなし,2026-12-29
+86,M27:天下無双 豪華版Ⅲ(専属),M27: Second to None Deluxe Edition III (Exclusive),銃器,Weapon,40643,2026-12-03,1,40643,40643,330571,81287,20,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+164,"HUNTER×HUNTER
+トレーディングコラボガチャBOX",Hunter × Hunter collaboration Event Tradeable Lucky Draw,お宝 / 宝箱,Treasure / treasure chest,2266,2026-12-15,3,1801,1861,16257,325,37,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+429,トレーディングコラボガチャ:Fate/stay night [Heaven's Feel],Tradable Lucky Draw: Fate/Stay Night [Heaven's Feel],お宝 / 宝箱,Treasure / treasure chest,1268,2026-12-29,1,1268,1492,16257,1395,18,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+430,AK-47:リヴァイ 進化版(専属),AK47: Strongest Human Enjoy Edition (Exclusive),銃器,Weapon,1301,2026-12-26,1,1301,1535,8129,2601,27,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+431,M4A1:進撃の巨人 先鋒版(専属),M4A1: Power Reverence Vanguard Edition (Exclusive),銃器,Weapon,813,2026-12-24,13,1152,1161,1621419,1626,329,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+432,M4A1:進撃の巨人 旗艦版(専属),M4A1: Power Reverence Flagship Edition (Exclusive),銃器,Weapon,1626,2026-12-28,15,1709,1626,1625737,3251,93,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+433,M4A1:進撃の巨人 豪華旗艦版(専属),M4A1: Power Reverence Deluxe Flagship Edition (Exclusive),銃器,Weapon,3307,2026-12-29,20,3319,3651,17516,6503,45,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+434,AK-47:リヴァイ 先鋒版(専属),AK47: Strongest Human Vanguard Edition (Exclusive),銃器,Weapon,,,,,650,1625737,1301,389,直近30日間の取引データなし,2026-12-29
+435,AK-47:リヴァイ 旗艦版(専属),AK47: Strongest Human Flagship Edition (Exclusive),銃器,Weapon,2439,2026-12-29,12,2463,2439,11860,4877,65,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+436,M16A4:自由の翼 先鋒版(専属),M16A4: Liberty Wind Vanguard Edition (Exclusive),銃器,Weapon,813,2026-12-16,3,903,1161,650295,1626,201,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+437,M16A4:自由の翼 進化版(専属),M16A4: Liberty Wind Enjoy Edition (Exclusive),銃器,Weapon,3251,2026-12-25,3,2546,2730,13170,3251,22,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+438,M16A4:自由の翼 旗艦版(専属),M16A4: Liberty Wind Flagship Edition (Exclusive),銃器,Weapon,3877,2026-12-29,53,3371,3886,21731,6503,64,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+443,M27:ドラゴンフォース 旗艦版(専属),M27: Dragon Force Flagship Edition (exclusive),銃器,Weapon,6503,2026-12-29,24,6503,6503,31424,13006,89,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+444,P90:ドラゴンフォース 先鋒版(専属),P90: Dragon Force Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,813,2026-12-10,2,813,813,6456,1626,57,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+445,P90:ドラゴンフォース 豪華版(専属),P90: Dragon Force Enjoy Edition (Exclusive),不明（カテゴリタグなし）,,1626,2026-12-15,1,1626,2518,4272,3251,13,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+446,P90:ドラゴンフォース 旗艦版(専属),P90: Dragon Force Flagship Edition (exclusive),不明（カテゴリタグなし）,,3251,2026-12-23,8,3251,3251,325147,6503,7,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+447,SACR-L:ドラゴンフォース 先鋒版(専属),SACR-L: Dragon Force Vanguard Edition (Exclusive),銃器,Weapon,1626,2026-12-26,3,1626,1626,148831,3251,51,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+448,SACR-L:ドラゴンフォース 豪華版(専属),SACR-L: Dragon Force Enjoy Edition (Exclusive),銃器,Weapon,3251,2026-12-03,2,3251,3251,17885,6503,12,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+449,SACR-L:ドラゴンフォース 旗艦版(専属),SACR-L: Dragon Force Flagship Edition (Exclusive),銃器,Weapon,6503,2026-12-28,27,6503,6503,15553,13006,13,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+450,CS LR4:ドラゴンフォース 先鋒版(専属),CS/LR-4: Dragon Force Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,3203,2026-12-29,6,3237,4363,6296,3369,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+451,CS LR4:ドラゴンフォース 豪華版(専属),CS/LR-4: Dragon Force Enjoy Edition (Exclusive),不明（カテゴリタグなし）,,6646,2026-12-29,3,7804,7334,14355,7309,3,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+452,CS LR4:ドラゴンフォース 旗艦版(専属),CS/LR-4: Dragon Force Flagship Edition (exclusive),不明（カテゴリタグなし）,,11356,2026-12-29,40,11023,11151,16969,12052,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+453,M27:ドラゴンフォース 先鋒版(専属),M27: Dragon Force Vanguard Edition (Exclusive),銃器,Weapon,1626,2026-12-26,2,1626,1626,8963,3251,43,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+454,M27:ドラゴンフォース 豪華版(専属),M27: Dragon Force Enjoy Edition (Exclusive),銃器,Weapon,3251,2026-12-26,2,3251,3251,13006,6503,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+466,HK50:炎炎ノ消防隊 先鋒版(専属),HK50: Blaze Firefighters Vanguard Edition (Exclusive),銃器,Weapon,163,2026-12-19,1,163,797,6038,813,25,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+467,HK50:炎炎ノ消防隊 豪華版(専属),HK50: Blaze Firefighters Enjoy Edition (Exclusive),銃器,Weapon,,,,,992,2692,1626,11,直近30日間の取引データなし,2026-12-29
+468,HK50:炎炎ノ消防隊 旗艦版(専属),HK50: Blaze Firefighters Flagship Edition (Exclusive),銃器,Weapon,,,,,3251,6503,3251,6,直近30日間の取引データなし,2026-12-29
+469,M860:ハーレイ･クイン 先鋒版(専属),M860: Harley Quinn Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,650,2026-12-22,7,682,969,4263,813,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+470,M860:ハーレイ･クイン 豪華版(専属),M860: Harley Quinn Enjoy Edition (Exclusive),不明（カテゴリタグなし）,,1655,2026-12-16,1,1655,4715,4877,1626,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+471,M860:ハーレイ･クイン 旗艦版(専属),M860: Harley Quinn Flagship Edition (Exclusive),不明（カテゴリタグなし）,,7153,2026-12-27,3,6078,7316,7316,7869,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+472,AUG:ハーレイ･クイン 先鋒版(専属),AUG: Harley Quinn Vanguard Edition (Exclusive),銃器,Weapon,,,,,813,4957,813,20,直近30日間の取引データなし,2026-12-29
+473,AUG:ハーレイ･クイン 豪華版(専属),AUG: Harley Quinn Enjoy Edition (Exclusive),銃器,Weapon,2113,2026-12-29,2,2032,2276,11609,2325,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+474,AUG:ハーレイ･クイン 旗艦版(専属),AUG: Harley Quinn Flagship Edition (exclusive),銃器,Weapon,1475,2026-12-04,2,2363,8129,31447,3251,3,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+476,初号機95式 Ⅲ型(専属),QBZ-95: Unit-01 Type III (Exclusive),銃器,Weapon,7428,2026-12-23,5,6719,10670,10670,8169,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+477,初号機95式 覚醒型(専属),QBZ-95: Unit-01 Awakening(Exclusive),銃器,Weapon,12367,2026-12-29,44,11540,12611,31487,13006,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+478,初号機95式 Ⅱ型(専属),QBZ-95: Unit-01 Type II (Exclusive),銃器,Weapon,4074,2026-12-29,32,3659,3868,10613,4079,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+479,初号機95式 Ⅰ型(専属),QBZ-95: Unit-01 Type I (Exclusive),銃器,Weapon,3121,2026-12-22,3,2946,3250,11624,1626,17,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+516,M27:ハンコック Lv.1(専属),M27: Pirate Empress Vanguard Edition (Exclusive),銃器,Weapon,1138,2026-12-14,1,1138,1143,2926,2926,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+517,M27:ハンコック Lv.2(専属),M27: Pirate Empress Enjoy Edition (Exclusive),銃器,Weapon,,,,,3559,3559,5202,1,直近30日間の取引データなし,2026-12-29
+518,M27:ハンコック Lv.3(専属),M27: Pirate Empress Advanced Edition (Exclusive),銃器,Weapon,,,,,0,0,10080,0,直近30日間の取引データなし,2026-12-29
+519,M27:ハンコック Lv.4(専属),M27: Pirate Empress Flagship Edition (Exclusive),銃器,Weapon,,,,,7316,19509,19509,3,直近30日間の取引データなし,2026-12-29
+520,M27:ハンコック Lv.5(専属),M27: Pirate Empress Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,32515,0,直近30日間の取引データなし,2026-12-29
+521,M27:ハンコック Lv.6(専属),M27: Pirate Empress Deluxe Edition II (Exclusive),銃器,Weapon,,,,,0,0,43895,0,直近30日間の取引データなし,2026-12-29
+522,M27:ハンコック Lv.7(専属),M27: Empress Deluxe Edition III(Exclusive),銃器,Weapon,,,,,19509,19509,52024,3,直近30日間の取引データなし,2026-12-29
+523,「HEADLINERS:星の演説者」BOX,Rainbow Sounds: Planet Speech Box,お宝 / 宝箱,Treasure / treasure chest,,,,,13656,32515,22760,2,直近30日間の取引データなし,2026-12-29
+524,「HEADLINERS:センターステップ」BOX,Rainbow Sounds: Fantasy Dance Box,お宝 / 宝箱,Treasure / treasure chest,,,,,97544,97544,22760,1,直近30日間の取引データなし,2026-12-29
+525,95式:チョッパー Lv.1(専属),QBZ-95: Chopper Pioneer Edition (Exclusive),銃器,Weapon,,,,,819,3807,1626,79,直近30日間の取引データなし,2026-12-29
+526,95式:チョッパー Lv.2(専属),QBZ-95: Chopper Enjoyment Edition (Exclusive),銃器,Weapon,655,2026-12-14,1,655,650,5178,3251,38,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+527,95式:チョッパー Lv.3(専属),95式:乔巴 Aggressive Edition (Exclusive),銃器,Weapon,,,,,3313,6482,6503,4,直近30日間の取引データなし,2026-12-29
+528,95式:チョッパー Lv.4(専属),QBZ-95: Chopper Flagship Edition (Exclusive),銃器,Weapon,,,,,2601,1525010,11705,19,直近30日間の取引データなし,2026-12-29
+529,95式:チョッパー Lv.5(専属),QBZ-95: Chopper Deluxe Edition I(Exclusive),銃器,Weapon,,,,,7685,7685,9754,1,直近30日間の取引データなし,2026-12-29
+530,95式:チョッパー Lv.6(専属),QBZ-95: Chopper Deluxe Edition II (Exclusive),銃器,Weapon,,,,,8942,21539,17883,5,直近30日間の取引データなし,2026-12-29
+531,95式:チョッパー Lv.7(専属),QBZ-95: Chopper Deluxe Edition III (Exclusive),銃器,Weapon,,,,,17883,29242,32515,4,直近30日間の取引データなし,2026-12-29
+532,AK14:チョッパー Lv.1(専属),AK14: Chopper Vanguard Edition (Exclusive),銃器,Weapon,163,2026-12-29,3,257,242,6552,325,41,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+533,AK14:チョッパー Lv.2(専属),AK14: Chopper Enjoy Edition (Exclusive),銃器,Weapon,,,,,486,5331,650,8,直近30日間の取引データなし,2026-12-29
+534,AK14:チョッパー Lv.3(専属),AK14: Chopper Advanced Edition (Exclusive),銃器,Weapon,650,2026-12-06,1,650,3130,3130,1301,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+535,AK14:チョッパー Lv.4(専属),AK14: Chopper Flagship Edition (Exclusive),銃器,Weapon,,,,,5853,5853,2601,1,直近30日間の取引データなし,2026-12-29
+536,AK14:チョッパー Lv.5(専属),AK14: Chopper Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,5202,0,直近30日間の取引データなし,2026-12-29
+537,AK14:チョッパー Lv.6(専属),AK14: Chopper Deluxe Edition II (Exclusive),銃器,Weapon,,,,,23778,23778,10405,1,直近30日間の取引データなし,2026-12-29
+538,AK14:チョッパー Lv.7(専属),AK14: Chopper Deluxe Edition III (Exclusive),銃器,Weapon,,,,,0,0,20809,0,直近30日間の取引データなし,2026-12-29
+539,SK12:チョッパー Lv.1(専属),SK12: Chopper Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,163,2026-12-18,4,163,163,1625575,813,368,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+540,SK12:チョッパー Lv.2(専属),SK12: Chopper Deluxe Edition (Exclusive),不明（カテゴリタグなし）,,,,,,748,35539,1626,56,直近30日間の取引データなし,2026-12-29
+541,SK12:チョッパー Lv.3(専属),SK12: Chopper Deluxe Edition (Exclusive),不明（カテゴリタグなし）,,,,,,1387,3242,3251,5,直近30日間の取引データなし,2026-12-29
+542,SK12:チョッパー Lv.4(専属),SK12: Chopper Flagship Edition (Exclusive),不明（カテゴリタグなし）,,,,,,1460,6503,6503,5,直近30日間の取引データなし,2026-12-29
+543,SK12:チョッパー Lv.5(専属),SK12: Chopper Deluxe Edition I (Exclusive),不明（カテゴリタグなし）,,,,,,0,0,10405,0,直近30日間の取引データなし,2026-12-29
+544,SK12:チョッパー Lv.6(専属),SK12: Chopper Deluxe Edition II (Exclusive),不明（カテゴリタグなし）,,,,,,0,0,14632,0,直近30日間の取引データなし,2026-12-29
+545,SK12:チョッパー Lv.7(専属),SK12: Chopper Deluxe Edition III (Exclusive),不明（カテゴリタグなし）,,,,,,0,0,17883,0,直近30日間の取引データなし,2026-12-29
+546,UZI:チョッパー Lv.1(専属),UZI: Chopper Pioneer Edition (Exclusive),不明（カテゴリタグなし）,,,,,,387,88356,813,59,直近30日間の取引データなし,2026-12-29
+547,UZI:チョッパー Lv.2(専属),UZI: Chopper Premium Edition (Exclusive),不明（カテゴリタグなし）,,,,,,857,5404,1626,8,直近30日間の取引データなし,2026-12-29
+548,UZI:チョッパー Lv.3(専属),UZI: Tony Tony Chopper Enterprising Edition (Exclusive),不明（カテゴリタグなし）,,,,,,4877,4877,3251,1,直近30日間の取引データなし,2026-12-29
+549,UZI:チョッパー Lv.4(専属),UZI: Tony Tony Chopper Flagship Edition (Exclusive),不明（カテゴリタグなし）,,2341,2026-12-15,1,2341,2437,2437,6503,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+550,UZI:チョッパー Lv.5(専属),UZI: Chopper Deluxe Edition I (Exclusive),不明（カテゴリタグなし）,,,,,,0,0,10405,0,直近30日間の取引データなし,2026-12-29
+551,UZI:チョッパー Lv.6(専属),UZI: Chopper Deluxe Edition II (Exclusive),不明（カテゴリタグなし）,,,,,,0,0,14632,0,直近30日間の取引データなし,2026-12-29
+552,UZI:チョッパー Lv.7(専属),UZI: Chopper Deluxe Edition III(Exclusive),不明（カテゴリタグなし）,,,,,,0,0,17883,0,直近30日間の取引データなし,2026-12-29
+553,AUG:ハンコック Lv.1(専属),AUG: Pirate Empress Pioneer Edition (Exclusive),銃器,Weapon,1138,2026-12-14,1,1138,1138,3182,2926,7,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+554,AUG:ハンコック Lv.2(専属),AUG: Pirate Empress Enjoy Version (Exclusive),銃器,Weapon,,,,,3565,3565,5202,1,直近30日間の取引データなし,2026-12-29
+555,AUG:ハンコック Lv.3(専属),AUG: Pirate Empress Advanced Edition (Exclusive),銃器,Weapon,,,,,5321,5321,10080,1,直近30日間の取引データなし,2026-12-29
+556,AUG:ハンコック Lv.4(専属),AUG: Pirate Empress Flagship Edition (Exclusive),銃器,Weapon,,,,,7316,7316,19509,1,直近30日間の取引データなし,2026-12-29
+557,AUG:ハンコック Lv.5(専属),AUG: Pirate Empress Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,32515,0,直近30日間の取引データなし,2026-12-29
+558,AUG:ハンコック Lv.6(専属),AUG: Pirate Empress Deluxe Edition II (Exclusive),銃器,Weapon,,,,,18470,18470,43895,1,直近30日間の取引データなし,2026-12-29
+559,AUG:ハンコック Lv.7(専属),AUG: Pirate Empress Deluxe Edition III (Exclusive),銃器,Weapon,,,,,0,0,52024,0,直近30日間の取引データなし,2026-12-29
+560,81式:ハンコック Lv.1(専属),81式: Pirate Empress Vanguard Edition (Exclusive),銃器,Weapon,,,,,1138,2764,2926,15,直近30日間の取引データなし,2026-12-29
+561,81式:ハンコック Lv.2(専属),Type 81: Pirate Empress Enjoyment Edition (Exclusive),銃器,Weapon,,,,,0,0,5202,0,直近30日間の取引データなし,2026-12-29
+562,81式:ハンコック Lv.3(専属),Type 81: Pirate Empress Advanced Edition (Exclusive),銃器,Weapon,,,,,0,0,10080,0,直近30日間の取引データなし,2026-12-29
+563,81式:ハンコック Lv.4(専属),Type 81: Pirate Empress Flagship Edition (Exclusive),銃器,Weapon,,,,,0,0,19509,0,直近30日間の取引データなし,2026-12-29
+564,81式:ハンコック Lv.5(専属),Type 81: Pirate Empress Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,32515,0,直近30日間の取引データなし,2026-12-29
+565,81式:ハンコック Lv.6(専属),Type 81: Pirate Empress Deluxe Edition II (Exclusive),銃器,Weapon,,,,,0,0,43895,0,直近30日間の取引データなし,2026-12-29
+566,81式:ハンコック Lv.7(専属),81式: Pirate Empress Deluxe Edition III(Exclusive),銃器,Weapon,,,,,0,0,52024,0,直近30日間の取引データなし,2026-12-29
+576,輸送機:クロノエージェント,Fighter Plane: Epochal Energy,乗り物 / 輸送機,Vehicle / Transport Aircraft,,,,,0,0,81287,0,直近30日間の取引データなし,2026-12-29
+577,輸送機:クロノエージェント 精錬Ⅰ,Fighter Plane: Epochal Energy Phantasm I,乗り物 / 輸送機,Vehicle / Transport Aircraft,,,,,89416,99811,113802,13,直近30日間の取引データなし,2026-12-29
+578,輸送機:クロノエージェント 精錬Ⅱ,Fighter Plane: Epochal Energy Phantasm II,乗り物 / 輸送機,Vehicle / Transport Aircraft,113802,2026-12-01,1,113802,113802,113802,146316,12,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+579,輸送機:クロノエージェント 精錬Ⅲ,Fighter Plane: Epochal Energy Phantasm III,乗り物 / 輸送機,Vehicle / Transport Aircraft,,,,,130059,130059,162574,3,直近30日間の取引データなし,2026-12-29
+580,輸送機:クロノエージェント 精錬Ⅳ,Fighter Plane: Epochal Energy Phantasm IV,乗り物 / 輸送機,Vehicle / Transport Aircraft,162574,2026-12-25,1,162574,162574,162574,195088,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+581,輸送機:クロノエージェント 精錬Ⅴ,Fighter Plane: Epochal Energy Phantasm V,乗り物 / 輸送機,Vehicle / Transport Aircraft,219475,2026-12-16,3,219475,219475,260118,260118,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+582,AK-47:ゾロ Lv.1(専属),AK47: Zoro Vanguard Edition (Exclusive),銃器,Weapon,,,,,1138,2330,2276,5,直近30日間の取引データなし,2026-12-29
+583,AK-47:ゾロ Lv.2(専属),AK47: Zoro Enjoy Edition (Exclusive),銃器,Weapon,,,,,3899,6012,4064,2,直近30日間の取引データなし,2026-12-29
+584,AK-47:ゾロ Lv.3(専属),AK47: Zoro Deluxe Edition (Exclusive),銃器,Weapon,,,,,0,0,8129,0,直近30日間の取引データなし,2026-12-29
+585,AK-47:ゾロ Lv.4(専属),AK47: Zoro Flagship Edition (Exclusive),銃器,Weapon,,,,,7316,14632,14632,4,直近30日間の取引データなし,2026-12-29
+586,AK-47:ゾロ Lv.5(専属),AK47: Zoro Deluxe Edition I(Exclusive),銃器,Weapon,,,,,0,0,23411,0,直近30日間の取引データなし,2026-12-29
+587,AK-47:ゾロ Lv.6(専属),MK5:総長の威光,銃器,Weapon,,,,,16257,16257,32515,2,直近30日間の取引データなし,2026-12-29
+588,AK-47:ゾロ Lv.7(専属),AK47: Zoro Deluxe Edition III (Exclusive),銃器,Weapon,19509,2026-12-15,1,19509,19509,42207,39018,5,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+589,AUG:ゾロ Lv.1(専属),AUG: Zoro Vanguard Edition (Exclusive),銃器,Weapon,1979,2026-12-01,1,1979,1138,1138,2276,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+590,AUG:ゾロ Lv.2(専属),AUG: Zoro Enjoy Edition (Exclusive),銃器,Weapon,,,,,3251,5838,4064,4,直近30日間の取引データなし,2026-12-29
+591,AUG:ゾロ Lv.3(専属),AUG: Zoro Initiative Edition (Exclusive),銃器,Weapon,4064,2026-12-21,1,4064,4334,6640,8129,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+592,AUG:ゾロ Lv.4(専属),AUG: Zoro Flagship Edition (Exclusive),銃器,Weapon,,,,,7316,12214,14632,5,直近30日間の取引データなし,2026-12-29
+593,AUG:ゾロ Lv.5(専属),AUG: Zoro Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,23411,0,直近30日間の取引データなし,2026-12-29
+594,AUG:ゾロ Lv.6(専属),AUG: Zoro Deluxe Edition II (Exclusive),銃器,Weapon,,,,,0,0,32515,0,直近30日間の取引データなし,2026-12-29
+595,M4A1:ゾロ Lv.1(専属),M4A1: Zoro Vanguard Edition (Exclusive),銃器,Weapon,,,,,0,0,3251,0,直近30日間の取引データなし,2026-12-29
+596,M4A1:ゾロ Lv.2(専属),M4A1: Zoro Grandeur Enjoy Edition (Exclusive),銃器,Weapon,,,,,5059,5059,6503,1,直近30日間の取引データなし,2026-12-29
+597,M4A1:ゾロ Lv.3(専属),M4A1: Zoro Advance Edition (Exclusive),銃器,Weapon,,,,,6503,6503,13006,1,直近30日間の取引データなし,2026-12-29
+598,M4A1:ゾロ Lv.4(専属),M4A1: Zoro Flagship Edition (Exclusive),銃器,Weapon,,,,,9754,16347,19509,8,直近30日間の取引データなし,2026-12-29
+599,M4A1:ゾロ Lv.5(専属),M4A1: Zoro Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,29263,0,直近30日間の取引データなし,2026-12-29
+600,M4A1:ゾロ Lv.6(専属),M4A1: Zoro Deluxe Edition II (Exclusive),銃器,Weapon,,,,,21947,21947,48772,1,直近30日間の取引データなし,2026-12-29
+601,M4A1:ゾロ Lv.7(専属),M4A1: Zoro Deluxe Edition III (Exclusive),銃器,Weapon,,,,,29263,29263,73158,10,直近30日間の取引データなし,2026-12-29
+602,AUG:ゾロ Lv.7(専属),AUG: Zoro Deluxe Edition III(Exclusive),銃器,Weapon,,,,,19509,19509,39018,2,直近30日間の取引データなし,2026-12-29
+604,M4A1:進撃の巨人 豪華旗艦版+(専属),M4A1: Power Reverence Deluxe Flagship Edition+ (Exclusive),銃器,Weapon,6503,2026-12-28,11,6503,6503,13099,13006,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+606,光り輝く夢(専属),Shining Dream (Exclusive),衣装 / セット,Outfit / Set,686,2026-12-13,1,686,1063,1876,325,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+607,マシュマロバニー(専属),Bonnie Cotton Candy (Exclusive),衣装 / セット,Outfit / Set,322,2026-12-11,1,322,647,5308,325,23,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+608,トレーディングコラボガチャBOX:チェンソーマン第2弾,Tradable collaboration Lucky Draw: Chainsaw Man Phase 2,お宝 / 宝箱,Treasure / treasure chest,,,,,1557,1626,325,236,直近30日間の取引データなし,2026-12-29
+632,トレーディングコラボガチャBOX:転スラ第1弾,Tradable Lucky Draw: That Time I Got Reincarnated as a Slime Phase 1,お宝 / 宝箱,Treasure / treasure chest,,,,,1463,1626,325,818,直近30日間の取引データなし,2026-12-29
+633,M4A1:クロノエージェント 先鋒版,M4A1: Epochal Energy Vanguard Edition,銃器,Weapon,,,,,1961,6503,3251,17,直近30日間の取引データなし,2026-12-29
+634,M4A1:クロノエージェント 豪華版,M4A1: Epochal Energy Enjoy Edition,銃器,Weapon,,,,,3100,11036,4064,50,直近30日間の取引データなし,2026-12-29
+635,M4A1:クロノエージェント 進化版,M4A1: Epochal Energy Advanced Edition,銃器,Weapon,,,,,0,0,4877,0,直近30日間の取引データなし,2026-12-29
+636,M4A1:クロノエージェント 旗艦版,M4A1: Epochal Energy Flagship Edition,銃器,Weapon,4552,2026-12-16,1,4552,4552,54979,6503,19,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+637,M4A1:クロノエージェント 豪華版Ⅰ,M4A1: Epochal Energy Deluxe Edition I,銃器,Weapon,,,,,0,0,13006,0,直近30日間の取引データなし,2026-12-29
+638,M4A1:クロノエージェント 豪華版Ⅱ,M4A1: Epochal Energy Deluxe Edition II,銃器,Weapon,,,,,9754,17815,19509,12,直近30日間の取引データなし,2026-12-29
+639,M4A1:クロノエージェント 豪華版Ⅲ,M4A1: Epochal Energy Deluxe Edition III,銃器,Weapon,,,,,0,0,26012,0,直近30日間の取引データなし,2026-12-29
+640,M4A1:クロノエージェント･周年DX I,M4A1: Epochal Energy - Anniversary Platinum I,銃器,Weapon,16257,2026-12-29,34,16257,16257,40643,32515,23,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+641,M4A1:クロノエージェント･周年DX II,M4A1: Epochal Energy - Anniversary Platinum II,銃器,Weapon,39018,2026-12-29,21,39018,39018,39018,78035,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+642,M4A1:クロノエージェント･周年DX III,M4A1: Epochal Energy - Anniversary Platinum III,銃器,Weapon,,,,,105673,162574,211346,3,直近30日間の取引データなし,2026-12-29
+643,カエルサプライズ･超レア(取引可能),Frog Surprise - Super rare (Tradeable),お宝 / 宝箱,Treasure / treasure chest,163,2026-12-07,1,163,163,10636,325,208,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+646,トレーディングコラボガチャ:にじさんじ,Tradable Lucky Draw: NIJISANJI,お宝 / 宝箱,Treasure / treasure chest,1626,2026-12-25,2,1626,1626,1626,1788,327,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+657,AWM:雷槍 先鋒版(専属),AWM: Thunder Gun Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,,,,,813,1625737,1626,74,直近30日間の取引データなし,2026-12-29
+658,AWM:雷槍 豪華版(専属),AWM: Thunder Gun Enjoy Edition (Exclusive),不明（カテゴリタグなし）,,1777,2026-12-24,3,1676,1975,3260,3251,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+659,AWM:雷槍 旗艦版(専属),AWM: Thunder Gun Flagship Edition (Exclusive),不明（カテゴリタグなし）,,3251,2026-12-16,1,3251,3251,6503,6503,16,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+660,M16A4:信念の戦い 先鋒版(専属),M16A4: Battle of Faith Vanguard Edition (Exclusive),銃器,Weapon,,,,,813,1625737,1626,182,直近30日間の取引データなし,2026-12-29
+661,M16A4:信念の戦い 豪華版(専属),M16A4: Battle of Faith Enjoy Edition (Exclusive),銃器,Weapon,,,,,1626,19715,3251,34,直近30日間の取引データなし,2026-12-29
+662,M16A4:信念の戦い 旗艦版(専属),M16A4: Battle of Faith Flagship Edition (Exclusive),銃器,Weapon,3251,2026-12-06,1,3251,3251,6800,6503,16,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+693,トレーディングコラボガチャBOX:呪術廻戦第1弾,Tradable Lucky Draw: Jujutsu Kaisen Phase 1,お宝 / 宝箱,Treasure / treasure chest,1626,2026-12-13,3,1626,1626,1626,325,130,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+711,M4A1:2号機 先鋒版(専属),M4A1: Unit-02 Vanguard Edition (Exclusive),銃器,Weapon,2191,2026-12-22,2,2026,2178,31019,1626,28,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+712,M4A1:2号機 豪華版(専属),M4A1: Unit-02 Enjoy Edition (Exclusive),銃器,Weapon,3221,2026-12-25,5,2412,3902,3955,3542,5,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+713,M4A1:2号機 旗艦版(専属),M4A1: Unit-02 Flagship Edition (Exclusive),銃器,Weapon,3881,2026-12-29,57,3621,3881,10567,6503,36,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+714,89式:零号機 先鋒版(専属),AR-18: Unit-00 Vanguard Edition (Exclusive),銃器,Weapon,163,2026-12-17,3,190,249,5048,325,31,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+715,89式:零号機 豪華版(専属),AR-18: Unit-00 Enjoy Edition (Exclusive),銃器,Weapon,,,,,779,1187,650,9,直近30日間の取引データなし,2026-12-29
+716,89式:零号機 旗艦版(専属),AR-18: Unit-00 Flagship Edition (Exclusive),銃器,Weapon,1491,2026-12-26,5,1372,1463,9992,1639,16,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+741,トレーディングガチャBOX:DEATH NOTE,Tradable Lucky Draw: DEATH NOTE,お宝 / 宝箱,Treasure / treasure chest,,,,,1626,5544,325,142,直近30日間の取引データなし,2026-12-29
+742,脱走･殿堂の秘宝(取引可能),Breakout: Golden Treasure (Tradeable),お宝 / 宝箱,Treasure / treasure chest,293,2026-12-12,1,293,1462,16257,325,14,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+743,森羅万象･第六天魔王車両BOX(取引可能),Panorama: The Sixth Heaven Dark Lord Vehicle Chest (tradable),お宝 / 宝箱,Treasure / treasure chest,,,,,97544,97544,130059,5,直近30日間の取引データなし,2026-12-29
+744,殿堂水晶BOX(取引可能),Palace Crystal Treasure Box (Tradable),お宝 / 宝箱,Treasure / treasure chest,,,,,0,0,43895,0,直近30日間の取引データなし,2026-12-29
+778,CS LR4:双生の輪廻 先鋒版(専属),CS/LR-4: Light and Night Samsara Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,,,,,2126,2276,2276,2,直近30日間の取引データなし,2026-12-29
+779,CS LR4:双生の輪廻 豪華版(専属),CS/LR-4: Light and Night Samsara Enjoy Edition (Exclusive),不明（カテゴリタグなし）,,,,,,2780,4389,4064,4,直近30日間の取引データなし,2026-12-29
+780,CS LR4:双生の輪廻 進化版(専属),CS/LR-4: Light and Night Samsara Advanced Edition (Exclusive),不明（カテゴリタグなし）,,,,,,5165,5165,8129,1,直近30日間の取引データなし,2026-12-29
+781,CS LR4:双生の輪廻 旗艦版(専属),CS/LR-4: Light and Night Samsara Flagship Edition (Exclusive),不明（カテゴリタグなし）,,,,,,7316,14601,14632,23,直近30日間の取引データなし,2026-12-29
+782,CS LR4:双生の輪廻 豪華版Ⅰ(専属),CS/LR-4: Light and Night Samsara Deluxe Edition I (Exclusive),不明（カテゴリタグなし）,,,,,,11705,11705,23411,1,直近30日間の取引データなし,2026-12-29
+783,CS LR4:双生の輪廻 豪華版Ⅱ(専属),CS/LR-4: Light and Night Samsara Deluxe Edition II (Exclusive),不明（カテゴリタグなし）,,,,,,16257,28020,32515,7,直近30日間の取引データなし,2026-12-29
+784,CS LR4:双生の輪廻 豪華版Ⅲ(専属),CS/LR-4: Light and Night Samsara Deluxe Edition III (Exclusive),不明（カテゴリタグなし）,,,,,,19509,30065,39018,31,直近30日間の取引データなし,2026-12-29
+785,95式:メインボーカル 先鋒版(専属),QBZ-95: Spotlight Vocalist Vanguard Edition (Exclusive),銃器,Weapon,,,,,0,0,3251,0,直近30日間の取引データなし,2026-12-29
+786,95式:メインボーカル 豪華版(専属),QBZ-95: Spotlight Vocalist Enjoy Edition (Exclusive),銃器,Weapon,,,,,6503,6503,6503,2,直近30日間の取引データなし,2026-12-29
+787,95式:メインボーカル 進化版(専属),QBZ-95: Spotlight Vocalist Progressive Edition (Exclusive),銃器,Weapon,,,,,0,0,13006,0,直近30日間の取引データなし,2026-12-29
+788,95式:メインボーカル 旗艦版(専属),QBZ-95: Spotlight Vocalist Flagship Edition (Exclusive),銃器,Weapon,,,,,9754,9754,19509,7,直近30日間の取引データなし,2026-12-29
+789,95式:メインボーカル 豪華版Ⅰ(専属),QBZ-95: Spotlight Lead Singer Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,29263,0,直近30日間の取引データなし,2026-12-29
+790,95式:メインボーカル 豪華版Ⅱ(専属),QBZ-95: Spotlight Lead Singer Deluxe Edition II (Exclusive),銃器,Weapon,,,,,21947,21947,43895,1,直近30日間の取引データなし,2026-12-29
+791,95式:メインボーカル 豪華版Ⅲ(専属),QBZ-95: Spotlight Lead Singer Deluxe Edition III (Exclusive),銃器,Weapon,,,,,29263,29263,58527,22,直近30日間の取引データなし,2026-12-29
+792,スチールホイール,Alloy Wheels,チップ / チップ,Chip / Chip,3219,2026-12-17,2,1691,163,162574,325,411,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+793,衝突ドレイン,Blood Frenzy,チップ / チップ,Chip / Chip,,,,,163,162574,325,392,直近30日間の取引データなし,2026-12-29
+794,中級防護,Lv. 1 Armor,チップ / チップ,Chip / Chip,163,2026-12-06,1,163,163,105774,325,305,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+795,爆発抑制,Explosion Delay,チップ / チップ,Chip / Chip,,,,,0,0,325,0,直近30日間の取引データなし,2026-12-29
+796,敏捷なハンドリング,Agile Steering,チップ / チップ,Chip / Chip,163,2026-12-08,2,163,163,29985,325,395,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+797,ハンドルの同期,Steering Sync,チップ / チップ,Chip / Chip,163,2026-12-06,1,163,163,160514,325,551,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+798,究極防振,Ultimate Shock Absorption,チップ / チップ,Chip / Chip,163,2026-12-06,1,163,163,162574,325,476,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+799,慣性改善,Inertia Optimization,チップ / チップ,Chip / Chip,,,,,0,0,325,0,直近30日間の取引データなし,2026-12-29
+800,ハイスピードターボ,Turbo Speed,チップ / チップ,Chip / Chip,163,2026-12-06,1,163,163,162574,325,434,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+801,パワーコア,Power Core,チップ / チップ,Chip / Chip,29914,2026-12-08,2,15038,163,162574,325,608,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+802,最適なトルク,Best Torque,チップ / チップ,Chip / Chip,2383,2026-12-08,2,5230,163,162574,325,587,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+803,電光石火,Move like the wind.,チップ / チップ,Chip / Chip,,,,,0,0,325,0,直近30日間の取引データなし,2026-12-29
+850,【オーロラ】取引可能BOX,"""Azure Sky"" Tradable Gift Box",お宝 / 宝箱,Treasure / treasure chest,1005,2026-12-24,2,1006,1006,16257,1104,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+856,M16A4:青薔薇の剣 豪華版Ⅲ(専属),M16A4: Blue Rose Sword Gun Deluxe Edition III (Exclusive),銃器,Weapon,,,,,19509,19509,39018,1,直近30日間の取引データなし,2026-12-29
+857,ルフィ Ⅰ(専属),Luffy I (Exclusive),衣装 / セット,Outfit / Set,4552,2026-12-14,1,4552,4552,6482,6503,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+858,ルフィ Ⅱ(専属),Luffy II (Exclusive),衣装 / セット,Outfit / Set,,,,,5202,11076,7804,8,直近30日間の取引データなし,2026-12-29
+859,ルフィ Ⅲ(専属),Luffy III (Exclusive),衣装 / セット,Outfit / Set,,,,,6503,10639,10405,10,直近30日間の取引データなし,2026-12-29
+860,ルフィ Ⅳ(専属),Luffy IV (Exclusive),衣装 / セット,Outfit / Set,,,,,8454,283805,14306,5,直近30日間の取引データなし,2026-12-29
+861,ルフィ Ⅴ(専属),Luffy V (Exclusive),衣装 / セット,Outfit / Set,,,,,16064,16488,19509,2,直近30日間の取引データなし,2026-12-29
+862,ルフィ:ワノ国討ち入り(専属),Luffy: Wano Country Infiltration (Exclusive),衣装 / セット,Outfit / Set,20809,2026-12-15,2,20809,20809,50152,39018,3,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+863,81式:ランベントライト 豪華版Ⅰ(専属),Type 81: Lambent Light Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,23411,0,直近30日間の取引データなし,2026-12-29
+864,トレーディングコラボガチャBOX:BLEACH Vol.1,Tradable Lucky Draw: BLEACH Vol.1,お宝 / 宝箱,Treasure / treasure chest,,,,,678,1626,325,630,直近30日間の取引データなし,2026-12-29
+865,トレーディングコラボガチャBOX:BLEACH Vol.2,Tradable Lucky Draw: BLEACH Vol.2,お宝 / 宝箱,Treasure / treasure chest,1449,2026-12-08,1,1449,1138,1626,325,877,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+866,M16A4:青薔薇の剣 先鋒版(専属),M16A4: Blue Rose Sword Gun Vanguard Edition (Exclusive),銃器,Weapon,,,,,1200,3086,2276,16,直近30日間の取引データなし,2026-12-29
+867,M16A4:青薔薇の剣 豪華版(専属),M16A4: Blue Rose Sword Gun Enjoy Edition (Exclusive),銃器,Weapon,,,,,2136,4596,4227,6,直近30日間の取引データなし,2026-12-29
+868,M16A4:青薔薇の剣 進化版(専属),M16A4: Blue Rose Sword Gun Advanced Edition (Exclusive),銃器,Weapon,,,,,4064,8129,8129,2,直近30日間の取引データなし,2026-12-29
+869,M16A4:青薔薇の剣 旗艦版(専属),M16A4: Blue Rose Sword Gun Flagship Edition (Exclusive),銃器,Weapon,,,,,7316,7316,14632,5,直近30日間の取引データなし,2026-12-29
+870,M16A4:青薔薇の剣 豪華版Ⅰ(専属),M16A4: Blue Rose Sword Gun Deluxe Edition I (Exclusive),銃器,Weapon,,,,,0,0,23411,0,直近30日間の取引データなし,2026-12-29
+871,M16A4:青薔薇の剣 豪華版Ⅱ(専属),M16A4: Blue Rose Sword Gun Deluxe Edition II (Exclusive),銃器,Weapon,,,,,16257,16257,32515,2,直近30日間の取引データなし,2026-12-29
+872,81式:ランベントライト 先鋒版(専属),Type 81: Lambent Light Vanguard Edition (Exclusive),銃器,Weapon,,,,,1138,2808,2276,22,直近30日間の取引データなし,2026-12-29
+873,81式:ランベントライト 豪華版(専属),Type 81: Lambent Light Enjoy Edition (Exclusive),銃器,Weapon,,,,,2113,12208,4227,12,直近30日間の取引データなし,2026-12-29
+874,ルフィ Ⅵ(専属),Luffy VI (Exclusive),衣装 / セット,Outfit / Set,,,,,14344,30164,26012,4,直近30日間の取引データなし,2026-12-29
+875,81式:ランベントライト 進化版(専属),Type 81: Lambent Light Advanced Edition (Exclusive),銃器,Weapon,,,,,4453,5012,8129,3,直近30日間の取引データなし,2026-12-29
+876,81式:ランベントライト 旗艦版(専属),Type 81: Lambent Light Flagship Edition (Exclusive),銃器,Weapon,,,,,7316,7316,14632,2,直近30日間の取引データなし,2026-12-29
+877,81式:ランベントライト 豪華版Ⅱ(専属),Type 81: Lambent Light Deluxe Edition II (Exclusive),銃器,Weapon,,,,,16257,16257,32515,1,直近30日間の取引データなし,2026-12-29
+878,81式:ランベントライト 豪華版Ⅲ(専属),Type 81: Lambent Light Deluxe Edition III (Exclusive),銃器,Weapon,,,,,19509,19517,39018,2,直近30日間の取引データなし,2026-12-29
+883,M4A1:ニキシア 先鋒版(専属),M4A1: Nyxia Vanguard Edition (Exclusive),銃器,Weapon,813,2026-12-16,1,813,813,2920,1626,28,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+884,M4A1:ニキシア 豪華版(専属),M4A1: Nyxia Enjoy Edition (Exclusive),銃器,Weapon,1626,2026-12-19,1,1626,1626,4160,3251,23,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+885,M4A1:ニキシア 旗艦版(専属),M4A1: Nyxia Flagship Edition (Exclusive),銃器,Weapon,3251,2026-12-16,3,3251,3251,7399,6503,15,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+886,95式:ガイウス 先鋒版(専属),QBZ-95: Gaius Vanguard Edition (Exclusive),銃器,Weapon,,,,,1588,7924,1626,6,直近30日間の取引データなし,2026-12-29
+887,95式:ガイウス 豪華版(専属),QBZ-95: Gaius Enjoy Edition (Exclusive),銃器,Weapon,1627,2026-12-21,4,1626,1626,3572,3251,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+888,95式:ガイウス 旗艦版(専属),QBZ-95: Gaius Flagship Edition (Exclusive),銃器,Weapon,3251,2026-12-29,2,3251,3251,3887,6503,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+889,安全第一,Safety First,チップ / チップ,Chip / Chip,163,2026-12-06,1,163,163,162574,325,285,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+890,腕自慢,Get Busy Hands,チップ / チップ,Chip / Chip,,,,,163,162574,325,879,直近30日間の取引データなし,2026-12-29
+891,一輪走行,Unicycle Drive,チップ / チップ,Chip / Chip,,,,,163,162574,325,1277,直近30日間の取引データなし,2026-12-29
+892,M16A4:雲 先鋒版(専属),M16A4: Cloud Vanguard Edition (Exclusive),銃器,Weapon,813,2026-11-30,1,813,813,162574,1626,228,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+893,M16A4:雲 豪華版(専属),M16A4: Cloud Enjoy Edition (Exclusive),銃器,Weapon,1626,2026-12-17,1,1626,1626,4007,3251,53,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+894,M16A4:雲 旗艦版(専属),M16A4: Cloud Flagship Edition (Exclusive),銃器,Weapon,,,,,3251,7407,6503,31,直近30日間の取引データなし,2026-12-29
+912,脱走S2･殿堂の秘宝(取引可能),Breakout S2: Radiant Golden Treasure (Tradeable),お宝 / 宝箱,Treasure / treasure chest,163,2026-12-24,2,163,163,2986,325,22,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+913,AK-47:日輪の倚天 先鋒版,AK47: Celestial Sunpiercer Vanguard Edition,銃器,Weapon,,,,,4001,4046,3251,2,直近30日間の取引データなし,2026-12-29
+914,AK-47:日輪の倚天 豪華版,AK47: Celestial Sunpiercer Enjoy Edition,銃器,Weapon,,,,,2113,6705,4064,16,直近30日間の取引データなし,2026-12-29
+915,AK-47:日輪の倚天 進化版,AK47: Celestial Sunpiercer Enterprising Edition,銃器,Weapon,,,,,0,0,4877,0,直近30日間の取引データなし,2026-12-29
+916,AK-47:日輪の倚天 旗艦版,AK47: Celestial Sunpiercer Flagship Edition,銃器,Weapon,,,,,4552,11333,6503,8,直近30日間の取引データなし,2026-12-29
+917,AK-47:日輪の倚天 豪華版Ⅰ,AK47: Celestial Sunpiercer Deluxe Edition I,銃器,Weapon,,,,,0,0,13006,0,直近30日間の取引データなし,2026-12-29
+918,AK-47:日輪の倚天 豪華版Ⅱ,AK47: Celestial Sunpiercer Deluxe Edition II,銃器,Weapon,9754,2026-12-23,1,9754,0,0,19509,0,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+919,AK-47:日輪の倚天･神兵DX Ⅰ,AK47: Celestial Sunpiercer - Ultimate Divine Weapon I,銃器,Weapon,22427,2026-12-26,11,19824,22513,31497,32515,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+920,AK-47:日輪の倚天･神兵DX Ⅱ,AK47: Celestial Sunpiercer - Ultimate Divine Weapon II,銃器,Weapon,39018,2026-12-07,1,39018,47439,60237,78035,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+921,AWM:ギャラクシーブレイカー･戦艦DX Ⅰ,AWM: Dawn Breaker of the Galaxy - Ultimate Battleship I,不明（カテゴリタグなし）,,16257,2026-12-25,12,17147,16257,32514748,32515,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+922,AK-47:日輪の倚天 豪華版Ⅲ,AK47: Celestial Sunpiercer Deluxe Edition III,銃器,Weapon,,,,,0,0,26012,0,直近30日間の取引データなし,2026-12-29
+923,S38サプライズ･超レア(取引可能),S38 Surprise - Super Rare (Tradeable),お宝 / 宝箱,Treasure / treasure chest,,,,,975,2528,325,5,直近30日間の取引データなし,2026-12-29
+924,「シャルロッテ」取引可能BOX,"""Iridescent Dream"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,2437,2026-12-27,10,2412,2600,16257,2734,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+926,クロノエージェント･スペシャルBOX,Epochal Energy - Gilt Gift Box,お宝 / 宝箱,Treasure / treasure chest,,,,,15932,23970,18208,3,直近30日間の取引データなし,2026-12-29
+927,ウラノエージェント･スペシャルBOX,Epochal Shadow - Gilt Gift Box,お宝 / 宝箱,Treasure / treasure chest,,,,,18208,18208,18208,1,直近30日間の取引データなし,2026-12-29
+936,星霊の旅人(専属),Celestial Traveler (Exclusive),不明（カテゴリタグなし）,,,,,,813,9545,1626,79,直近30日間の取引データなし,2026-12-29
+937,冬物語:定春(専属),Winter Encounter: Sadaharu (Exclusive),不明（カテゴリタグなし）,,,,,,0,0,1626,0,直近30日間の取引データなし,2026-12-29
+938,電力循環,Electricity Cycle,チップ / チップ,Chip / Chip,,,,,163,99968,325,178,直近30日間の取引データなし,2026-12-29
+939,ゾロ Ⅰ(専属),Zoro I (Exclusive),衣装 / セット,Outfit / Set,4552,2026-12-19,2,5706,7651,51802,6503,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+940,ゾロ Ⅱ(専属),Zoro II (Exclusive),衣装 / セット,Outfit / Set,5202,2026-12-28,2,5203,0,0,7804,0,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+941,ゾロ Ⅲ(専属),Zoro III (Exclusive),衣装 / セット,Outfit / Set,6503,2026-12-11,1,6503,6503,6503,10405,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+942,トレーニングコラボガチャBOX:エヴァ第3弾絶版,Tradeable Lucky Draw: EVA No.3 Limited Edition,お宝 / 宝箱,Treasure / treasure chest,975,2026-12-12,2,975,975,1484,325,254,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+943,新年のカエルサプライズ･超レア(取引可能),New Year Limited Frog Head Surprise - Super Rare (Tradeable),お宝 / 宝箱,Treasure / treasure chest,,,,,15747,15747,325,1,直近30日間の取引データなし,2026-12-29
+944,S39サプライズ･超レア(取引可能),S39 Surprise - Super Rare (Tradeable),お宝 / 宝箱,Treasure / treasure chest,,,,,325,8129,325,14,直近30日間の取引データなし,2026-12-29
+945,専用衣装LvUPチケット(取引可能),Exclusive Outfit Upgrade Voucher (Tradeable),お宝 / 宝箱,Treasure / treasure chest,325,2026-12-29,46,526,325,16252,650,437,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+946,M4A1:ハオ 先鋒版(専属),M4A1: Asakura Hao Vanguard Edition (Exclusive),銃器,Weapon,813,2026-12-15,2,813,813,21985,1626,39,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+947,M4A1:ハオ 豪華版(専属),M4A1: Asakura Hao Enjoy Edition (Exclusive),銃器,Weapon,1992,2026-12-06,1,1992,2497,3775,3251,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+948,M4A1:ハオ 旗艦版(専属),M4A1: Asakura Hao Flagship Edition (Exclusive),銃器,Weapon,3251,2026-12-23,3,3940,5365,7212,6503,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+949,M4A1:ハオ 旗艦版+(専属),M4A1: Asakura Hao Flagship Edition+ (Exclusive),銃器,Weapon,6503,2026-12-29,10,6503,6503,13006,13006,11,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+950,MC-X:麻倉 葉 先鋒版(専属),MC-X: Yoh Asakura Pioneer Edition (Exclusive),銃器,Weapon,813,2026-12-14,1,813,813,10857,1626,63,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+951,MC-X:麻倉 葉 豪華版(専属),MC-X: Yoh Asakura Enjoy Edition (Exclusive),銃器,Weapon,,,,,0,0,3251,0,直近30日間の取引データなし,2026-12-29
+952,MC-X:麻倉 葉 旗艦版(専属),MC-X: Yoh Asakura Flagship Edition (Exclusive),銃器,Weapon,,,,,0,0,6503,0,直近30日間の取引データなし,2026-12-29
+953,MC-X:麻倉 葉 旗艦版+(専属),MC-X: Yoh Asakura Flagship Edition+ (Exclusive),銃器,Weapon,6503,2026-12-09,1,6503,6503,9907,13006,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+954,M4A1:聖銃女王(専属),M4A1: Gunfire Coronation (Exclusive),銃器,Weapon,1938,2026-12-29,9,1943,1949,19995,2213,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+955,ゾロ Ⅳ(専属),Zoro IV (Exclusive),衣装 / セット,Outfit / Set,,,,,11221,15552,14306,5,直近30日間の取引データなし,2026-12-29
+956,ゾロ Ⅴ(専属),Zoro V (Exclusive),衣装 / セット,Outfit / Set,11055,2026-12-05,1,11055,0,0,19509,0,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+957,ゾロ Ⅵ(専属),Zoro VI (Exclusive),衣装 / セット,Outfit / Set,14306,2026-12-06,1,14306,0,0,26012,0,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+958,ゾロ:ワノ国討ち入り(専属),Zoro: Wano Country Infiltration (Exclusive),衣装 / セット,Outfit / Set,,,,,0,0,39018,0,直近30日間の取引データなし,2026-12-29
+959,平常心,Calm and Collected,チップ / チップ,Chip / Chip,163,2026-12-06,1,163,163,162574,325,219,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+960,回路制御,Circuit Control,チップ / チップ,Chip / Chip,163,2026-12-26,1,163,163,21531,325,226,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+961,2人協力,Duo Collaboration,チップ / チップ,Chip / Chip,19600,2026-12-11,1,19600,163,32622,325,252,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+962,オーバーヒート,Power Overload,チップ / チップ,Chip / Chip,,,,,163,16339,325,250,直近30日間の取引データなし,2026-12-29
+963,孤独な旅,Lonely Journey,チップ / チップ,Chip / Chip,4874,2026-12-26,1,4874,163,162084,5360,386,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+971,X型記念:戦龍(専属),Model X Commemoration: Dragon War (Exclusive),不明（カテゴリタグなし）,,,,,,813,2170,1626,104,直近30日間の取引データなし,2026-12-29
+972,サンジ I(専属),Sanji I (Exclusive),衣装 / セット,Outfit / Set,4552,2026-11-29,1,4552,4552,7196,6503,24,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+973,サンジ II(専属),Sanji II (Exclusive),衣装 / セット,Outfit / Set,,,,,5202,10172,7804,19,直近30日間の取引データなし,2026-12-29
+974,サンジ III(専属),Sanji III (Exclusive),衣装 / セット,Outfit / Set,,,,,6503,8847,10405,2,直近30日間の取引データなし,2026-12-29
+975,サンジ IV(専属),Sanji IV (Exclusive),衣装 / セット,Outfit / Set,,,,,0,0,14306,0,直近30日間の取引データなし,2026-12-29
+976,サンジ V(専属),Sanji V (Exclusive),衣装 / セット,Outfit / Set,,,,,0,0,19509,0,直近30日間の取引データなし,2026-12-29
+977,サンジ VI(専属),Sanji VI (Exclusive),衣装 / セット,Outfit / Set,,,,,0,0,26012,0,直近30日間の取引データなし,2026-12-29
+978,サンジ:ワノ国討ち入り(専属),Sanji: Wano Country Infiltration (Exclusive),衣装 / セット,Outfit / Set,,,,,20809,34664,39018,2,直近30日間の取引データなし,2026-12-29
+979,「もこもこクマさん」取引可能BOX,【Hug Bear】Tradable Gift Box,お宝 / 宝箱,Treasure / treasure chest,13645,2026-12-24,17,11698,13586,16161,15098,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+980,脱走S3･殿堂の秘宝(取引可能),Breakout S3: Radiant Golden Treasure (Tradeable),お宝 / 宝箱,Treasure / treasure chest,177,2026-12-27,3,168,163,1634,325,1607,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+981,MP5:不知火舞 先鋒版(専属),MP5: Mai Shiranui Vanguard Edition (Exclusive),不明（カテゴリタグなし）,,6776,2026-12-26,13,6025,8737,12619,7212,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+982,MP5:不知火舞 豪華版(専属),MP5: Mai Shiranui Enjoy Edition (Exclusive),不明（カテゴリタグなし）,,8327,2026-12-29,32,7712,11544,11640,8060,2,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+983,MP5:不知火舞 旗艦版(専属),MP5: Mai Shiranui Flagship Edition (Exclusive),不明（カテゴリタグなし）,,10823,2026-12-29,19,11302,13650,13650,11551,1,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+984,SACR-L:不知火舞 先鋒版(専属),SACR-L: Mai Shiranui Vanguard Edition (Exclusive),銃器,Weapon,2970,2026-12-02,1,2970,3251,3251,1626,3,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+985,SACR-L:不知火舞 豪華版(専属),SACR-L: Mai Shiranui Enjoy Edition (Exclusive),銃器,Weapon,3611,2026-12-22,4,3248,2972,5040,3251,9,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+986,SACR-L:不知火舞 旗艦版(専属),SACR-L: Mai Shiranui Flagship Edition (Exclusive),銃器,Weapon,3702,2026-12-29,11,3810,5853,6997,6503,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+992,S40サプライズ･超レア(取引可能),S40 Surprise - Super Rare (Tradeable),お宝 / 宝箱,Treasure / treasure chest,,,,,260,631,325,27,直近30日間の取引データなし,2026-12-29
+996,車両チップ：氷と炎,Vehicle Chip: Ice and Fire,チップ / チップ,Chip / Chip,2434,2026-12-29,34,2851,2653,8400,3484,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+997,AK-47:天翔ける金龍 超DX Ⅰ,AK-47: Dragon Roar Sky Ultra Supreme I,銃器,Weapon,,,,,52245,718155,40643,5,直近30日間の取引データなし,2026-12-29
+998,AK-47:天翔ける金龍 超DX Ⅱ,AK-47: Dragon Roar Sky Ultra Supreme II,銃器,Weapon,32515,2026-12-29,6,32531,32515,70685,40643,15,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+999,AK-47:天翔ける金龍 超DX Ⅲ,AK-47: Dragon Roar Sky Ultra Supreme III,銃器,Weapon,65029,2026-12-28,9,65029,65029,130059,81287,21,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1000,AK-47:天翔ける金龍 超DX Ⅳ,AK-47: Dragon Roar Sky Ultra Supreme IV,銃器,Weapon,130059,2026-12-25,4,130059,130059,130064,162574,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1001,AK-47:天翔ける金龍 超DX Ⅴ,AK-47: Dragon Roar Sky Ultra Supreme V,銃器,Weapon,260118,2026-12-09,1,260118,260118,260120,325147,5,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1002,AK-47:天翔ける金龍 超DX Ⅵ,AK-47: Dragon Roar Sky Ultra Supreme VI,銃器,Weapon,455206,2026-12-27,6,455206,455206,741957,650295,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1003,車両チップ：炎の力,Vehicle Chip: Power of Flame,チップ / チップ,Chip / Chip,2437,2026-12-28,36,2429,2395,16761,2671,20,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1004,車両チップ：雷の力,Vehicle Chip: Power of Thunder,チップ / チップ,Chip / Chip,2146,2026-12-25,10,1975,1746,4931,2361,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1010,「ナイトバタフライ」取引可能BOX,"""Chaos Butterfly"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,7397,2026-12-28,12,7030,7316,16257,7301,12,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1017,車両チップ:リバース,Vehicle Chip: Counterflow Core,チップ / チップ,Chip / Chip,1138,2026-12-24,8,1711,2396,16257,2276,5,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1018,トレーディングコラボガチャBOX:竈門炭治郎＆無限列車,Tradable Gacha: Tanjiro Kamado & Mugen Train Supply Box,お宝 / 宝箱,Treasure / treasure chest,927,2026-12-23,3,800,668,1502,1019,642,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1019,脱走･鎏金のお宝(取引可能),Breakout: Radiant Golden Treasure (Tradeable),お宝 / 宝箱,Treasure / treasure chest,163,2026-12-27,10,838,163,16257,325,20580,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1032,「ふわふわビキニ」取引可能BOX,"""Innocent Fantasy"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,,,,,974,16257,325,13,直近30日間の取引データなし,2026-12-29
+1038,95式:JACKPOT 豪華版,QBZ-95: Golden Blade Enjoy Edition,銃器,Weapon,2113,2026-12-23,2,2113,2113,1300590,4064,231,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1039,95式:JACKPOT 旗艦版,QBZ-95: Golden Blade Flagship Edition,銃器,Weapon,4552,2026-12-10,1,4552,4552,32872,6503,117,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1040,95式:JACKPOT 先鋒版,QBZ-95: Golden Blade Vanguard Edition,銃器,Weapon,1626,2026-12-23,2,1626,1626,6194,3251,65,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1041,95式:JACKPOT 進化版,QBZ-95: Golden Blade Advancement Edition,銃器,Weapon,,,,,4882,6204,4877,3,直近30日間の取引データなし,2026-12-29
+1042,95式:JACKPOT 豪華版Ⅰ,QBZ-95: Golden Blade Deluxe Edition I,銃器,Weapon,,,,,8129,8129,13006,1,直近30日間の取引データなし,2026-12-29
+1043,95式:JACKPOT 豪華版Ⅱ,QBZ-95: Golden Blade Deluxe Edition II,銃器,Weapon,,,,,9754,26880,19509,41,直近30日間の取引データなし,2026-12-29
+1044,95式:JACKPOT 豪華版Ⅲ,QBZ-95: Golden Blade Deluxe Edition III,銃器,Weapon,,,,,15905,15905,26012,1,直近30日間の取引データなし,2026-12-29
+1045,95式:JACKPOT･周年DX Ⅰ,QBZ-95: Golden Blade - Anniversary Ultimate I,銃器,Weapon,16257,2026-12-29,22,16257,16257,1625737,32515,90,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1046,95式:JACKPOT･周年DX Ⅱ,QBZ-95: Golden Blade - Anniversary Ultimate II,銃器,Weapon,39018,2026-12-27,6,39018,39018,78552,78035,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1047,95式:JACKPOT･周年DX Ⅲ,QBZ-95: Golden Blade - Anniversary Ultimate III,銃器,Weapon,,,,,105673,105673,211346,2,直近30日間の取引データなし,2026-12-29
+1048,「​JKニキシア」取引可能BOX,"""Agent Nyxia·JK"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,1149,2026-12-20,5,960,1453,7729,325,15,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1054,「うさうさエプロン」取引可能BOX,"""Baking Game"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,2047,2026-12-26,5,1654,2774,16147,2109,7,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1055,車両チップ：サイレント,Vehicle Chip: Titmouse,チップ / チップ,Chip / Chip,2139,2026-12-28,9,1675,1138,10101,2276,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1067,「夏の約束」取引可能BOX,"""Sparkling Promise"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,4776,2026-12-26,6,4714,4754,12224,5253,7,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1068,コラボガチャBOX:進撃の巨人第4弾(取引可能),Lucky Draw: Attack on Titan collaboration Vol.4 (Tradable),お宝 / 宝箱,Treasure / treasure chest,649,2026-12-19,2,584,519,1065,325,2025,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1069,車両チップ：破刃,Vehicle Chip: Broken Blade,チップ / チップ,Chip / Chip,3912,2026-12-14,4,2191,1138,16961,2276,9,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1093,金のサメサプライズ･超レア(取引可能),Golden Shark Surprise - Super Rare (Tradeable),お宝 / 宝箱,Treasure / treasure chest,,,,,2975,5749,325,2,直近30日間の取引データなし,2026-12-29
+1094,【中華ゾンビ娘】取引可能BOX,"""Bounce Phantom"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,3799,2026-12-28,12,3497,3539,16147,4204,19,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1104,車両チップ：十五夜,Vehicle Chip: Mid-Autumn,チップ / チップ,Chip / Chip,3435,2026-12-13,5,2378,3232,16257,2276,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1110,車両チップ：無限,Vehicle Chip: Infinite,チップ / チップ,Chip / Chip,1460,2026-12-21,1,1460,1592,4011,2276,5,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1111,LI-NING 極光天行(専属),Li-Ning Jiguang Tianxing (Exclusive),衣装 / セット,Outfit / Set,21338,2026-12-29,26,23561,24215,26189,25407,9,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1112,LI-NING レトロシリーズ(専属),Li-Ning Retro Series (Exclusive),衣装 / セット,Outfit / Set,8062,2026-12-29,44,8280,7958,10041,8642,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1113,LI-NING 極光風行(専属),Li-Ning Jiguang Fengxing (Exclusive),衣装 / セット,Outfit / Set,8722,2026-12-28,42,6382,7106,8896,6373,6,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1134,「​トレインスター」取引可能BOX,"""Railway Intern"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,1167,2026-12-15,1,1167,1187,16257,325,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1144,【クールシュガー】取引可能BOX,"""Broken Sweetie"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,1653,2026-12-25,18,1609,1462,16257,1818,168,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1201,【いちごムース】取引可能BOX,"""Strawberry Ice Cream"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,16257,2026-12-24,8,2247,163,5519,17883,304,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1221,【ボンボンショコラ】取引可能BOX,"""Heart of Wine Romance"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,475,2026-12-27,7,2597,488,9683,522,12,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1253,車両チップ：春芽,Vehicle Chip: Spring Bud,チップ / チップ,Chip / Chip,1138,2026-12-27,5,1236,1705,16257,2276,3,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1254,【お花見さんぽ】取引可能BOX,"""Cherry Blossom Day"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,897,2026-12-24,4,697,871,2978,987,70,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1310,トレーディングコラボガチャBOX:『東京喰種』コラボ第6弾,Tradable Gacha: Tokyo Ghoul Season 6,お宝 / 宝箱,Treasure / treasure chest,203,2026-12-27,4,186,242,15918,325,605,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1316,「ルージュの法則」取引可能BOX,"""Scarlet Law"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,293,2026-12-26,7,291,293,1006,325,36,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1327,トレーディングコラボガチャBOX:にじさんじ第4弾,Tradable Gacha: NIJISANJI Vol.4,お宝 / 宝箱,Treasure / treasure chest,751,2026-12-23,13,1365,741,4841,826,473,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1328,【恋する昭和レトロ】取引可能BOX,"""Modern Times"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,876,2026-12-21,6,738,860,3251,325,28,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1368,【恋のメモ帳】取引可能BOX,【白日恋语】可交易礼盒,お宝 / 宝箱,Treasure / treasure chest,2437,2026-12-26,9,3359,2437,12188,9759,24,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1407,トレーディングコラボガチャBOX:BLEACH 第二弾,Tradable Lucky Draw: BLEACH Vol.2,お宝 / 宝箱,Treasure / treasure chest,637,2026-12-20,1,637,637,1460,325,493,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1408,【幻蝶の物語】取引可能BOX,"""Butterfly Tale"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,683,2026-12-29,8,782,974,2500,751,8,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1446,M16A4:レゾナンス･ゼロ 先鋒版,M16A4: Dark Matter Vanguard Edition,銃器,Weapon,1969,2026-12-12,8,1755,1990,59300,3251,38,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1447,M16A4:レゾナンス･ゼロ 豪華版,M16A4: Dark Matter Enjoy Edition,銃器,Weapon,2113,2026-12-27,5,2113,2113,77909,4064,103,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1448,M16A4:レゾナンス･ゼロ 進化版,M16A4: Dark Matter Hum Advanced Edition,銃器,Weapon,,,,,0,0,4877,0,直近30日間の取引データなし,2026-12-29
+1449,M16A4:レゾナンス･ゼロ 旗艦版,M16A4: Dark Matter Flagship Edition,銃器,Weapon,4552,2026-12-12,3,4552,4552,8158,6503,71,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1450,M16A4:レゾナンス･ゼロ 豪華版Ⅰ,M16A4: Dark Matter Deluxe Edition I,銃器,Weapon,,,,,9754,9754,13006,1,直近30日間の取引データなし,2026-12-29
+1451,M16A4:レゾナンス･ゼロ 豪華版Ⅱ,M16A4: Dark Matter Deluxe Edition II,銃器,Weapon,9754,2026-12-03,1,9754,9754,20158,19509,15,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1452,M16A4:レゾナンス･ゼロ 豪華版Ⅲ,M16A4: Dark Matter Deluxe Edition III,銃器,Weapon,,,,,0,0,26012,0,直近30日間の取引データなし,2026-12-29
+1453,M16A4:レゾナンス･ゼロ 周年DX Ⅰ,M16A4: Dark Matter Resonance - Anniversary Supreme I,銃器,Weapon,16257,2026-12-28,51,16279,16257,35124,32515,31,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1454,M16A4:レゾナンス･ゼロ 周年DX Ⅱ,M16A4: Dark Matter Resonance - Anniversary Supreme II,銃器,Weapon,39018,2026-12-21,13,40535,39018,47706,78035,3,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1455,M16A4:レゾナンス･ゼロ 周年DX Ⅲ,M16A4: Dark Matter Resonance - Anniversary Supreme III,銃器,Weapon,,,,,179971,179971,211346,1,直近30日間の取引データなし,2026-12-29
+1456,トレーディングガチャBOX:『エヴァ』第4弾,Tradable Lucky Draw: Evangelion Phase 4,お宝 / 宝箱,Treasure / treasure chest,712,2026-12-23,7,727,712,1458,782,449,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1463,ゼロ･ヴァンガード･スペシャルBOX,Stellar Core Era · Golden Gift Box,お宝 / 宝箱,Treasure / treasure chest,9169,2026-12-15,1,9169,9104,19468,18208,86,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1464,ヴェスパーライン･スペシャルBOX,Stardust Echo · Golden Gift Box,お宝 / 宝箱,Treasure / treasure chest,9169,2026-12-15,2,9137,9104,22386,18208,62,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1465,【荊棘の口づけ】取引可能BOX,"""Bramble Kiss"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,1803,2026-12-29,23,2154,1260,5001,4040,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1566,トレーディングコラボガチャBOX:鬼滅の刃 第2弾,Tradable Lucky Draw: Demon Slayer: Kimetsu no Yaiba Phase 2,お宝 / 宝箱,Treasure / treasure chest,,,,,530,16257,325,506,直近30日間の取引データなし,2026-12-29
+1620,トレーディングコラボガチャBOX:Fate/stay night [Heaven's Feel] 第2弾,Tradable Lucky Draw: Fate/stay night [Heaven's Feel] Vol. 2,お宝 / 宝箱,Treasure / treasure chest,,,,,0,0,325,0,直近30日間の取引データなし,2026-12-29
+1882,9周年･栄光殿堂チケットBOX（取引可能）,9th Anniversary · Hall of Glory Exclusive Draw Ticket Gift Box (Tradable),不明（カテゴリタグなし）,,73181,2026-12-23,1,73181,9104,97144,80498,183,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1883,【ハロウィンポリス】取引可能BOX,"""Sweet Pursuit"" Tradeable Gift Box",お宝 / 宝箱,Treasure / treasure chest,473,2026-12-28,6,473,473,1796,520,12,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1950,M4A1:天光のペガサス 超DX Ⅰ,M4A1: Skybreaker Pegasus Ultra Ultimate I,銃器,Weapon,32515,2026-12-03,1,32515,32515,34251,40643,7,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1951,M4A1:天光のペガサス 超DX Ⅱ,M4A1: Skybreaker Pegasus Ultra Supreme II,銃器,Weapon,32515,2026-12-29,24,32515,32515,49005,40643,130,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1952,M4A1:天光のペガサス 超DX Ⅲ,M4A1: Skybreaker Pegasus Ultra Supreme III,銃器,Weapon,65029,2026-12-27,11,65029,65029,3251475,81287,79,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1953,M4A1:天光のペガサス 超DX Ⅳ,M4A1: Skybreaker Pegasus Ultra Supreme IV,銃器,Weapon,130059,2026-11-30,1,130059,130059,175625,162574,27,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1954,M4A1:天光のペガサス 超DX Ⅴ,M4A1: Skybreaker Pegasus Ultra Supreme V,銃器,Weapon,260118,2026-12-24,4,260118,260118,260118,325147,16,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+1955,M4A1:天光のペガサス 超DX Ⅵ,M4A1: Skybreaker Pegasus Ultra Ultimate VI,銃器,Weapon,455206,2026-12-14,4,455206,455206,455206,650295,10,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
+2126,車両チップ：祭典,Vehicle Chip: Celebration,チップ / チップ,Chip / Chip,3260,2026-12-13,2,3100,1953,16257,2276,4,※価格トレンドAPI(日次データ)に基づく近似値,2026-12-29
